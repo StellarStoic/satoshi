@@ -119,8 +119,11 @@
 
         <!-- -----------------------------LOTTERY STUFF----------------------------------------- -->
 
-<iframe src="https://playtdt.com/widget/LUCKYSATS" width="100%" height="950"
-frameborder="0" style="border: none; border-radius: 8px;" title="Daily Thunder
+<!-- The widget is another origin, so its height cannot be read from here: lotteryFrame.mjs sizes the frame
+     from measurements of the widget itself, because a frame shorter than its content pins a second scrollbar
+     beside the thin styled one the widget uses. The height attribute is the no-JS fallback. -->
+<iframe src="https://playtdt.com/widget/LUCKYSATS" id="lotteryWidget" width="100%" height="950"
+frameborder="0" style="border: none; border-radius: 8px; width: 100%; display: block;" title="Daily Thunder
 Lottery"> </iframe>
 
 <!-- Fixed Question Mark Icon -->
@@ -477,6 +480,7 @@ Lottery"> </iframe>
 <script src="index.js"></script>
 <script src="burgerMenu.js"></script>
 <script src="slip.js"></script>
+<script type="module" src="lotteryFrame.mjs"></script>
 
 
 </body>

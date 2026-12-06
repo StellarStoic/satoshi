@@ -1,9 +1,9 @@
-const CACHE = 'satoshi-static-v558';   // v558: Check LN can copy everything it found as text
+const CACHE = 'satoshi-static-v559';   // v559: the lottery frame is sized to the widget, one scrollbar
 const CACHE_METADATA_URL = '/__satoshi_pwa_metadata__';
 const CORE = [
     '/', '/offline.html', '/styles.css', '/theme.css', '/themeBootstrap.js', '/pwa.js', '/paymentService.mjs', '/siteHelp.css', '/siteHelp.mjs', '/seo.mjs', '/siteFooter.mjs', '/analytics.css', '/analytics.mjs', '/satoshiChat.css', '/satoshiChat.mjs', '/satoshiContext.mjs', '/AI_CONTEXT.md', '/nip05store.html', '/nip05store.mjs', '/copyonclick.js', '/powMining.mjs', '/powWorker.mjs', '/img/btc-map-pin.png',
     '/pollinationsAuth.mjs', '/ai-callback.html', '/aiCallback.css', '/aiCallback.mjs',
-    '/checkLn.html', '/checkLn.css', '/checkLn.mjs', '/lightningCheckModel.mjs',
+    '/checkLn.html', '/checkLn.css', '/checkLn.mjs', '/lightningCheckModel.mjs', '/lottery.html', '/lotteryFrame.mjs',
     '/settings.html', '/settings.css', '/settings.js', '/nostrKeys.html', '/nostrKeysGpu.mjs', '/vendor/nostr-key-miner/nostr_vanity.wgsl', '/vendor/nostr-key-miner/LICENSE',
     '/selfCustody.html', '/selfCustody.css', '/selfCustody.js',
     '/barkTxCost.html', '/barkTxCostModel.mjs', '/bark-pricing.json',
