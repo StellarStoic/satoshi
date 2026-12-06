@@ -47,3 +47,28 @@
 #lotteryWidget {
     margin-top: calc(62px + env(safe-area-inset-top));
 }
+
+/* The widget's own container carries box-shadow: 0 0 15px rgb(255 187 0 / 84%) and sits at the top of its
+   document, so the top of that glow is clipped by the frame's edge — the card arrives with a cut-off halo.
+   That clip cannot be removed from here: another origin's content cannot be given padding. This strip redraws
+   the missing part of the halo above the frame, in the widget's own colour and blur, so the glow reads as
+   whole. Remove it the day the widget pads its own body. */
+.lottery-frame {
+    position: relative;
+}
+
+.lottery-frame::before {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -13px;
+    width: min(100%, 480px);
+    height: 15px;
+    border-radius: 15px;
+    background: rgb(255 187 0 / 84%);
+    filter: blur(9px);
+    opacity: 0.85;
+    pointer-events: none;
+}
