@@ -39,3 +39,10 @@
 .yellow {
     color: yellow;
 }
+
+/* The widget was flush against the viewport edge, with the burger sitting on top of it. A margin the size of
+   the burger's own offset (styles.css: top: calc(24px + env(safe-area-inset-top))) lines the widget's top edge
+   up with the top of the icon and leaves the page's background showing above it. */
+#lotteryWidget {
+    margin-top: calc(24px + env(safe-area-inset-top));
+}
