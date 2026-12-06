@@ -40,9 +40,10 @@
     color: yellow;
 }
 
-/* The widget was flush against the viewport edge, with the burger sitting on top of it. A margin the size of
-   the burger's own offset (styles.css: top: calc(24px + env(safe-area-inset-top))) lines the widget's top edge
-   up with the top of the icon and leaves the page's background showing above it. */
+/* The widget was flush against the viewport edge, with the burger sitting on top of it. Clearing only the
+   icon's own top offset (24px) left the widget's card still starting inside the icon's row, which reads as
+   stuck. The icon's box is 24–54px (styles.css: #toggle top, height 30px), so the widget starts where the icon
+   ends plus 8px of air: the burger floats in its own band and the widget begins below it. */
 #lotteryWidget {
-    margin-top: calc(24px + env(safe-area-inset-top));
+    margin-top: calc(62px + env(safe-area-inset-top));
 }
